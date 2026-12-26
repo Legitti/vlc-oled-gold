@@ -1,0 +1,21 @@
+name: Attach OLED Gold 1.0.0 files
+on:
+  push:
+    branches: [package-v1.0.0]
+permissions:
+  contents: write
+jobs:
+  attach:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Verify the tagged package and attach it to the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -eu
+          gh repo clone "$GH_REPO" skin -- --depth 1 --branch v1.0.0
+          cd skin
+          sha256sum -c SHA256SUMS.txt
+          git archive --format=zip -o OLED-Gold-Artwork-1.0.0.zip HEAD assets
+          gh release upload v1.0.0 OLED-Gold.vlt OLED-Gold-Artwork-1.0.0.zip SHA256SUMS.txt
