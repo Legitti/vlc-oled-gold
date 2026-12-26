@@ -1,0 +1,13 @@
+OLED Gold 1.0.0 for VLC 3
+Windows and Linux with Skins2
+
+1. Keep OLED-Gold.vlt in a permanent folder. Do not extract the .vlt file.
+2. Open VLC and select Tools > Preferences > Interface.
+3. Select Use custom skin and click Choose.
+4. Select OLED-Gold.vlt, save, quit VLC completely and open it again.
+
+Press F during video playback to toggle fullscreen. Move the mouse to show
+the controls. Press Esc to return to the window.
+
+To restore VLC's default interface, press Ctrl+P, select Use native style
+under Interface, save and restart VLC.
