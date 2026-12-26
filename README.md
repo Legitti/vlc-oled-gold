@@ -2,7 +2,7 @@
 
 **[Download OLED-Gold.vlt](https://github.com/Legitti/vlc-oled-gold/releases/latest/download/OLED-Gold.vlt)** · [Release notes](https://github.com/Legitti/vlc-oled-gold/releases/latest) · [Installation](#installation)
 
-OLED Gold pairs a pure black background (`#000000`) with gold playback controls (`#F9B420`). Comfortaa labels and Font Awesome icons are built in. The skin includes a matching playlist, a resizable player and a floating fullscreen toolbar.
+OLED Gold pairs a pure black background with gold playback controls. Comfortaa labels and Font Awesome icons are built in. The skin includes a matching playlist, a resizable player and a floating fullscreen toolbar.
 
 ![VLC playing a sunset scene with a gold progress bar and pause button](assets/player.png)
 
